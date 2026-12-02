@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f3f5f8; color: #1f2933; }
+body.latihan { max-width: 720px; margin: 24px auto; padding: 0 16px; }
+header, footer { background: #1f3a5f; color: #fff; padding: 12px 24px; }
+header h1 { margin: 0; font-size: 1.3rem; }
+footer { text-align: center; font-size: .85rem; }
+.layout { display: flex; min-height: 75vh; }
+nav { width: 200px; background: #fff; border-right: 1px solid #dde3ea; padding: 16px; }
+nav a { display: block; padding: 8px; color: #1f3a5f; text-decoration: none; border-radius: 4px; }
+nav a:hover { background: #e6eef8; }
+main { flex: 1; padding: 24px; min-width: 0; overflow-x: auto; }
+table.data { width: 100%; border-collapse: collapse; background: #fff; margin-top: 12px; }
+.data th, .data td { border: 1px solid #dde3ea; padding: 8px 10px; text-align: left; }
+.data th { background: #e6eef8; }
+table.form td { padding: 6px 8px; vertical-align: top; }
+input[type=text], input[type=email], input[type=password], input[type=date], select, textarea {
+    width: 320px; max-width: 100%; padding: 7px; border: 1px solid #b8c2cc; border-radius: 4px; font: inherit; }
+button, .tombol { background: #2563a8; color: #fff; border: 0; padding: 7px 14px; border-radius: 4px;
+    cursor: pointer; text-decoration: none; display: inline-block; font-size: .9rem; }
+button.hapus { background: #b83232; }
+form.inline { display: inline; }
+.flash { background: #e3f6e8; border: 1px solid #9fd3ad; padding: 10px; border-radius: 4px; }
+.error { background: #fdecec; border: 1px solid #eab0b0; border-radius: 4px; padding: 0 12px; }
+.wajib { color: #b83232; }
+@media (max-width: 600px) { .layout { display: block; } nav { width: 100%; } }

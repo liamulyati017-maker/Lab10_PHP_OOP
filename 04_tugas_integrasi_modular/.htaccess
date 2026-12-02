@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /Lab10Web/04_tugas_integrasi_modular/
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>
+
+# Cegah file skema database diunduh lewat browser
+<FilesMatch "\.sql$">
+    Require all denied
+</FilesMatch>

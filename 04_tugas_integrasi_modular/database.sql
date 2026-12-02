@@ -1,0 +1,26 @@
+CREATE DATABASE IF NOT EXISTS latihan_oop CHARACTER SET utf8mb4;
+USE latihan_oop;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS kategori (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS artikel (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    judul VARCHAR(150) NOT NULL,
+    kategori_id INT NOT NULL,
+    status ENUM('draft','terbit') NOT NULL DEFAULT 'draft',
+    tag VARCHAR(100) NOT NULL DEFAULT '',
+    isi TEXT NOT NULL,
+    dibuat TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (kategori_id) REFERENCES kategori(id)
+);
+
+INSERT IGNORE INTO kategori (id, nama) VALUES (1, 'Teknologi'), (2, 'Pendidikan');
