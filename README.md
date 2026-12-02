@@ -1,8 +1,8 @@
 # Lab10Web — Praktikum 10: PHP OOP dan Framework Modular
 
-**Nama:** _(isi)_  
-**NIM:** _(isi)_  
-**Kelas:** _(isi)_
+**Nama:** _(Lia Mulyati)_  
+**NIM:** _(312510167)_  
+**Kelas:** _(I251D)_
 
 ## 1. Deskripsi Project
 Aplikasi CRUD **artikel, kategori, dan user** berbasis PHP OOP dengan struktur modular:
@@ -93,14 +93,27 @@ Awalan: `http://localhost/Lab10Web/04_tugas_integrasi_modular/`
 | 8 | Buka `admin/rahasia` | Halaman 404 |
 
 ## 8. Screenshot
+
+## Latihan 1
 ### Class Mobil
 ![Class Mobil](01_latihan1_oop/screenshots/01-class-mobil.png)
+### Mahasiswa.PHP
+<img width="449" height="318" alt="Screenshot 2026-12-02 181334" src="https://github.com/user-attachments/assets/dbf27fa3-ce7c-495f-b75d-44b467dff379" />
+
+### Pengayaan Produk
+<img width="268" height="197" alt="Screenshot 2026-12-02 181443" src="https://github.com/user-attachments/assets/7f3322fb-49af-4f63-85af-1d2130286615" />
+
+## Latihan 2
 ### Class Form
 ![Class Form](02_latihan2_form/screenshots/02-class-form.png)
 ### Penggunaan Form
 ![Penggunaan Form](02_latihan2_form/screenshots/03-penggunaan-form.png)
+
+## Latihan 3
 ### Koneksi Database
 ![Koneksi](03_latihan3_database/screenshots/04-koneksi.png)
+<img width="350" height="171" alt="Screenshot 2026-12-02 181728" src="https://github.com/user-attachments/assets/4982339a-c1ec-4abe-99ec-756bd5c48fee" />
+
 ### Struktur Direktori
 Lihat bagian 5.
 ### Template dan Routing
@@ -127,6 +140,21 @@ Lihat bagian 5.
 | File `.sql` bisa diunduh lewat browser | Akses ditolak lewat `.htaccess` |
 
 ## 10. Jawaban Pertanyaan Pemahaman
+1. Jelaskan perbedaan class dan object dengan contoh. 
+2. Apa fungsi constructor dan kapan __construct() dijalankan? 
+3. Jelaskan perbedaan public, private, dan protected. 
+4. Apa fungsi $this di dalam method class? 
+5. Mengapa class library tidak langsung menghasilkan halaman ketika file class dibuka? 
+6. Jelaskan alur penggunaan class Form dari membuat object hingga menampilkan form. 
+7. Apa tanggung jawab class Database? 
+8. Mengapa konfigurasi koneksi dipisahkan dari class Database? 
+9. Apa perbedaan module dan template? 
+10. Apa fungsi index.php sebagai front controller? 
+11. Bagaimana .htaccess meneruskan URL ke index.php? 
+12. Mengapa router perlu whitelist route? 
+13. Apa risiko SQL injection dan bagaimana prepared statement membantu menguranginya? 
+14. Jelaskan alur request browser hingga konten modul ditampilkan.
+### Jawaban
 1. **Class vs object.** Class adalah cetak biru; object adalah wujud nyata (instance) dari class. `Mobil` adalah class, `$mobilA = new Mobil()` adalah object.
 2. **Constructor** mengisi nilai awal atau menyiapkan object. `__construct()` dijalankan otomatis saat object dibuat dengan `new`.
 3. **public** dapat diakses dari mana saja; **private** hanya dari dalam class yang mendeklarasikannya; **protected** dari class itu dan turunannya.
