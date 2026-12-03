@@ -65,6 +65,9 @@ Lab10Web/
 │   └── template/              # header, sidebar, footer
 └── README.md
 ```
+
+<img width="112" height="363" alt="image" src="https://github.com/user-attachments/assets/6a42fd37-9221-40c6-95a6-adb0d808cd3e" />
+
 Setiap folder latihan juga berisi folder `screenshots/` dan dapat dijalankan sendiri.
 
 ## 6. Daftar Route
